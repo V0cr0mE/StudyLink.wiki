@@ -49,3 +49,42 @@ Pour pousser un dossier sur GitHub, voici les étapes à suivre :
      ```
 
 Assurez-vous que la branche que vous poussez (ici `main`) correspond à celle de votre dépôt sur GitHub (vous pourriez devoir utiliser `master` selon la configuration de votre dépôt). Voilà, votre dossier est maintenant sur GitHub ! Si vous avez d'autres questions, n'hésitez pas.
+
+
+## en cas de problème : 
+=======================
+
+si vous rencontrez ce genre de message : 
+```
+PS C:\laragon\www\StudyLink> git add .
+warning: in the working copy of '.env', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of '.gitignore', LF will be replaced by CRLF the next time Git touches it
+error: 'StudyLink/' does not have a commit checked out
+fatal: adding files failed```
+
+il faut les ajouter de façon manuel : 
+```bash
+git add .env
+git add .gitignore
+git add composer.json
+git add composer.lock
+git add symfony.lock
+git add bin/
+git add config/
+git add public/
+git add src/
+git add StudyLink/
+```
+
+
+si ensuite vous avez ce genre de message lors du push : 
+```
+PS C:\laragon\www\StudyLink> git push -u origin master
+fatal: 'URL_DU_DEPOT' does not appear to be a git repository
+fatal: Could not read from remote repository.
+```
+
+il faut alors entrer cette commande et recommencer : 
+```bash
+git remote set-url origin https://github.com/V0cr0mE/StudyLink.git
+```
