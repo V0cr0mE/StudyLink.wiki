@@ -60,7 +60,8 @@ PS C:\laragon\www\StudyLink> git add .
 warning: in the working copy of '.env', LF will be replaced by CRLF the next time Git touches it
 warning: in the working copy of '.gitignore', LF will be replaced by CRLF the next time Git touches it
 error: 'StudyLink/' does not have a commit checked out
-fatal: adding files failed```
+fatal: adding files failed
+```
 
 il faut les ajouter de façon manuel : 
 ```bash
